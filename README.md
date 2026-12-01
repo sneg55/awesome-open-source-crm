@@ -34,6 +34,7 @@ Every entry is openly licensed, maintained and self-hostable. Entries are listed
 - [Frappe CRM](https://github.com/frappe/crm) - Sales CRM for leads and deals, built on the Frappe framework.
 - [Krayin](https://github.com/krayin/laravel-crm) - Customer, lead and sales management built with Laravel.
 - [NextCRM](https://github.com/pdovhomilja/nextcrm-app) - CRM with projects, invoicing and documents, built with Next.js.
+- [Nolvi](https://github.com/nolvihq/nolvi) - CRM with a deal pipeline, proposals, time tracking and Factur-X invoicing for agencies and freelancers, built with NestJS and React.
 - [OroCRM](https://github.com/oroinc/crm-application) - CRM for marketing, sales and customer service, built on Symfony.
 - [Relaticle](https://github.com/relaticle/relaticle) - Companies, people, opportunities, tasks and notes, with a REST API that AI agents can read and update.
 - [Reloop](https://github.com/reloopcrm/reloop) - CRM that reads the history of a connected mailbox, ranks former customers worth winning back and drafts a follow-up for each.
