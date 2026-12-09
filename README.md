@@ -39,6 +39,7 @@ Every entry is openly licensed, maintained and self-hostable. Entries are listed
 - [Relaticle](https://github.com/relaticle/relaticle) - Companies, people, opportunities, tasks and notes, with a REST API that AI agents can read and update.
 - [Reloop](https://github.com/reloopcrm/reloop) - CRM that reads the history of a connected mailbox, ranks former customers worth winning back and drafts a follow-up for each.
 - [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) - CRM for sales, marketing and customer service, forked from SugarCRM Community Edition.
+- [supacrm](https://github.com/alexandre-sarfati/supacrm) - CRM that an AI assistant reads and writes over MCP, with one row per person, dated notes, reminders and a board, built with TypeScript and Postgres.
 - [tiny-crm](https://github.com/frikishaan/tiny-crm) - Small CRM built with Filament PHP.
 - [Twenty](https://github.com/twentyhq/twenty) - CRM with a customizable data model, built with TypeScript, NestJS and React.
 - [Warpdrive](https://github.com/sneg55/warpdrive) - Business development CRM modeled on Pipedrive, with pipelines, a deal workspace and two-way Gmail sync.
