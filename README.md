@@ -32,6 +32,7 @@ Every entry is openly licensed, maintained and self-hostable. Entries are listed
 - [EspoCRM](https://github.com/espocrm/espocrm) - CRM application with a single-page frontend and a REST API.
 - [Fat Free CRM](https://github.com/fatfreecrm/fat_free_crm) - Ruby on Rails CRM for contacts, leads, accounts and opportunities.
 - [Frappe CRM](https://github.com/frappe/crm) - Sales CRM for leads and deals, built on the Frappe framework.
+- [Gravity](https://github.com/Noveum/gravity) - CRM for founder-led sales of more than one product, keeping a separate relationship per product for each contact, with Gmail and Calendar sync and an OAuth MCP server.
 - [Krayin](https://github.com/krayin/laravel-crm) - Customer, lead and sales management built with Laravel.
 - [madOS](https://github.com/hachly/mados) - Multi-tenant CRM for agencies, with a sub-account per client, one inbox for SMS, email, calls and chat apps, workflows and bookings, built with TypeScript and Postgres.
 - [NextCRM](https://github.com/pdovhomilja/nextcrm-app) - CRM with projects, invoicing and documents, built with Next.js.
