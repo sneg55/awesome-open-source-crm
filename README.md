@@ -33,6 +33,7 @@ Every entry is openly licensed, maintained and self-hostable. Entries are listed
 - [Fat Free CRM](https://github.com/fatfreecrm/fat_free_crm) - Ruby on Rails CRM for contacts, leads, accounts and opportunities.
 - [Frappe CRM](https://github.com/frappe/crm) - Sales CRM for leads and deals, built on the Frappe framework.
 - [Krayin](https://github.com/krayin/laravel-crm) - Customer, lead and sales management built with Laravel.
+- [madOS](https://github.com/hachly/mados) - Multi-tenant CRM for agencies, with a sub-account per client, one inbox for SMS, email, calls and chat apps, workflows and bookings, built with TypeScript and Postgres.
 - [NextCRM](https://github.com/pdovhomilja/nextcrm-app) - CRM with projects, invoicing and documents, built with Next.js.
 - [Nolvi](https://github.com/nolvihq/nolvi) - CRM with a deal pipeline, proposals, time tracking and Factur-X invoicing for agencies and freelancers, built with NestJS and React.
 - [OroCRM](https://github.com/oroinc/crm-application) - CRM for marketing, sales and customer service, built on Symfony.
