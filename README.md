@@ -19,6 +19,7 @@ Every entry is openly licensed, maintained and self-hostable. Entries are listed
 - [Monica](https://github.com/monicahq/monica) - Personal relationship manager for keeping track of friends, family and business contacts.
 - [Nametag](https://github.com/mattogodoy/nametag) - Personal relationship manager that tracks birthdays and contact details and maps how people are connected.
 - [PingCRM](https://github.com/sneg55/pingcrm) - Networking CRM that syncs Gmail, Telegram, X and LinkedIn, scores relationships and drafts follow-ups.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [Tilly](https://github.com/carlassmann/tilly) - Relationship journal built as an offline-capable web app with client-side sync.
 
 ## Business CRM
