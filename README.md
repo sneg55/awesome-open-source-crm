@@ -31,6 +31,7 @@ Every entry is openly licensed, maintained and self-hostable. Entries are listed
 - [Django CRM](https://github.com/DjangoCRM/django-crm) - Leads, deals, tasks, projects and email campaigns, built on Django.
 - [EspoCRM](https://github.com/espocrm/espocrm) - CRM application with a single-page frontend and a REST API.
 - [Fat Free CRM](https://github.com/fatfreecrm/fat_free_crm) - Ruby on Rails CRM for contacts, leads, accounts and opportunities.
+- [Flowstack](https://github.com/jonthe83/flowstack-public) - Self-hosted business platform for small businesses with contacts, calendar and bookings, inbox, tasks, quotes and cases, written in PHP.
 - [Frappe CRM](https://github.com/frappe/crm) - Sales CRM for leads and deals, built on the Frappe framework.
 - [Gravity](https://github.com/Noveum/gravity) - CRM for founder-led sales of more than one product, keeping a separate relationship per product for each contact, with Gmail and Calendar sync and an OAuth MCP server.
 - [Krayin](https://github.com/krayin/laravel-crm) - Customer, lead and sales management built with Laravel.
