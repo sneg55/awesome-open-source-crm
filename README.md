@@ -2,7 +2,7 @@
 
 > Self-hostable open source software for managing customer and personal relationships.
 
-Every entry is openly licensed, maintained and self-hostable. Entries are listed alphabetically within each section. See the [inclusion criteria](CONTRIBUTING.md#inclusion-criteria).
+Every entry is openly licensed, actively maintained and self-hostable. Entries are listed alphabetically within each section. See the [inclusion criteria](CONTRIBUTING.md#inclusion-criteria).
 
 ## Contents
 

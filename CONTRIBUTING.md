@@ -9,7 +9,8 @@ An entry must meet all of these:
 - A CRM, or a framework built for making one. Adjacent tools such as helpdesks, schedulers and automation platforms are out of scope.
 - Licensed under an OSI-approved license, stated in the repository. Open-core projects qualify when the CRM itself runs under that license and paid add-ons live in separate directories.
 - Self-hostable, with installation documentation.
-- Maintained: not archived, with a commit in the last 12 months.
+- At least 2 months old when submitted, counted from the creation date of the repository.
+- Actively maintained: not archived, with a commit in the last 12 months.
 - Shows it works: a published release or a public live demo.
 
 ## Adding an entry
