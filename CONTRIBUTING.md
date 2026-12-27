@@ -10,6 +10,7 @@ An entry must meet all of these:
 - Licensed under an OSI-approved license, stated in the repository. Open-core projects qualify when the CRM itself runs under that license and paid add-ons live in separate directories.
 - Self-hostable, with installation documentation.
 - At least 2 months old when submitted, counted from the creation date of the repository.
+- At least 10 stars on GitHub when submitted.
 - Actively maintained: not archived, with a commit in the last 12 months.
 - Shows it works: a published release or a public live demo.
 
